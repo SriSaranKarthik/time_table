@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Slot Timetable</title>
+
+    <style>
+        body {
+            background-image: url('bg.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: Arial, sans-serif;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: auto;
+            background-color: rgba(255, 255, 255, 0.9);
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+            border: 2px solid #333;
+        }
+
+        th {
+            background-color: #ffcc00;
+        }
+
+        .time {
+            background-color: #ff9933;
+            font-weight: bold;
+        }
+
+        .mentor {
+            background-color: #d9ead3;
+            font-weight: bold;
+        }
+
+        .lunch {
+            background-color: #fce5cd;
+            font-weight: bold;
+            writing-mode: vertical-rl;
+            text-orientation: upright;
+            text-align: center;
+            letter-spacing: 20px;
+            min-width: 30px;
+        }
+
+        .free {
+            background-color: #d9eaf7;
+            font-weight: bold;
+        }
+
+        .subject {
+            background-color: rgba(255, 255, 255, 0.9);
+        }
+
+        caption {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: black;
+        }
+
+        .logo {
+            display: block;
+            margin: auto;
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+    <img src="logo.png" height="100" width="540" class="logo">
+
+    <br>
+
+    <table width="1200">
+        <caption>
+            SLOT TIME TABLE - K.SRISARAN KARTHIK (212224230275)
+        </caption>
+
+        <tr>
+            <th>Day/Time</th>
+            <th>8:00-9:29</th>
+            <th>9:45-11:15</th>
+            <th>11:30-12:15</th>
+            <th>12:15-1:15</th>
+            <th>1:15-2:45</th>
+            <th>3:00-4:29</th>
+        </tr>
+
+        <tr>
+            <td class="time">Monday</td>
+            <td class="free">FREE</td>
+            <td class="subject">WEB</td>
+            <td class="mentor">Mentor Meet</td>
+            <td class="lunch" rowspan="6">LUNCH</td>
+            <td class="subject">CN</td>
+            <td class="free">FREE</td>
+        </tr>
+
+        <tr>
+            <td class="time">Tuesday</td>
+            <td class="free">FREE</td>
+            <td class="subject">WEB</td>
+            <td class="mentor">Mentor Meet</td>
+            <td class="subject">WEB</td>
+            <td class="free">FREE</td>
+        </tr>
+
+        <tr>
+            <td class="time">Wednesday</td>
+            <td class="free">FREE</td>
+            <td class="subject">CN</td>
+            <td class="mentor">Mentor Meet</td>
+            <td class="subject">ML</td>
+            <td class="free">FREE</td>
+        </tr>
+
+        <tr>
+            <td class="time">Thursday</td>
+            <td class="free">FREE</td>
+            <td class="free">FREE</td>
+            <td class="mentor">Mentor Meet</td>
+            <td class="subject">ML</td>
+            <td class="free">FREE</td>
+        </tr>
+
+        <tr>
+            <td class="time">Friday</td>
+            <td class="free">FREE</td>
+            <td class="subject">CN</td>
+            <td class="mentor">Mentor Meet</td>
+            <td class="free">FREE</td>
+            <td class="free">FREE</td>
+        </tr>
+
+        <tr>
+            <td class="time">Saturday</td>
+            <td class="subject">WEB</td>
+            <td class="subject">CN</td>
+            <td class="mentor">Mentor Meet</td>
+            <td class="free">FREE</td>
+            <td class="free">FREE</td>
+        </tr>
+    </table>
+
+    <br><br>
+
+    <table width="700">
+        <caption>SUBJECT DETAILS</caption>
+
+        <tr>
+            <th>S. No.</th>
+            <th>Subject Code</th>
+            <th>Subject Name</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>19CS406</td>
+            <td>Computer Networks (CN)</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>19AI410</td>
+            <td>Machine Learning (ML)</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>19AI414</td>
+            <td>Fundamentals of Network Administration (FNAD)</td>
+        </tr>
+    </table>
+
+</body>
+</html>
